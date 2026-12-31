@@ -1,0 +1,2 @@
+# iawp-probe
+static pages
